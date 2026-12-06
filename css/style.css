@@ -268,6 +268,41 @@ html[dir=ltr] .cut{transform:scaleX(-1)}
 .rowhead .head{margin:0}
 .filters{margin-bottom:36px}
 
+.pcs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pc{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(20,18,14,.1);transition:transform .35s,box-shadow .35s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,18,14,.18)}
+.pc a{display:block;color:inherit;text-decoration:none;height:100%}
+.pcimg{aspect-ratio:4/5;overflow:hidden;background:var(--ink-2)}
+.pcimg img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .pcimg img{transform:scale(1.06)}
+.pcb{padding:22px 24px 26px;position:relative}
+.pcb .ic{width:34px;height:34px;color:var(--gold-deep);margin-bottom:10px}
+.pcb h3{margin:0 0 8px;font-size:1.35rem;color:var(--ink)}
+.pcb p{margin:0 0 14px;color:var(--muted);line-height:1.8}
+.pcl{font-weight:600;color:var(--gold-deep)}
+.spec{padding:76px 0;background:var(--ivory)}
+.spec.alt{background:#fff}
+.spec-in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.spec.alt .spec-t{order:2}
+.spec-t h2{margin:6px 0 14px}
+.spec-t .lead{margin:0 0 18px}
+.ticks{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks .ic{width:22px;height:22px;flex:none;color:var(--gold-deep);margin-top:2px}
+.mos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:5/4}
+.mos img{width:100%;height:100%;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px rgba(20,18,14,.14)}
+.mos img:first-child{grid-row:span 2}
+.mos-wide{aspect-ratio:auto;grid-template-rows:auto;grid-auto-rows:auto}
+.mos-wide img:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:16/8}
+.mos-wide img{aspect-ratio:4/3}
+@media (max-width:960px){
+ .pcs{grid-template-columns:1fr}
+ .pcimg{aspect-ratio:4/3}
+ .spec{padding:56px 0}
+ .spec-in{grid-template-columns:1fr;gap:28px}
+ .spec.alt .spec-t{order:0}
+}
+
 .band{background:var(--gold-btn);color:var(--ink);padding:64px 0}
 .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
 .band h2{margin:0;font-size:clamp(1.5rem,3vw,2.2rem);max-width:22ch}

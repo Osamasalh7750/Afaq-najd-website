@@ -26,7 +26,7 @@
   ['.hero .wrap>*','rv'],['.banner .wrap>*','rv'],['.facts li','rv'],
   ['.split>div:first-child','rv rv-s'],['.split>.frame,.split>.photo','rv rv-z'],
   ['.head','rv'],['.rowhead','rv'],['.filters','rv'],['.about-sub','rv'],
-  ['.card','rv'],['.pillar','rv'],['.val','rv rv-z'],['.crow','rv rv-s'],['.contact>div:first-child','rv'],
+  ['.card','rv'],['.pc','rv rv-z'],['.spec-t','rv rv-s'],['.mos','rv rv-z'],['.pillar','rv'],['.val','rv rv-z'],['.crow','rv rv-s'],['.contact>div:first-child','rv'],
   ['.quote blockquote','rv'],['.quote cite','rv'],['.band .wrap>*','rv'],['.gal .tile','rv rv-z']
  ];
  var els=[];
